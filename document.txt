@@ -1,0 +1,27 @@
+The AI-Powered Multimodal Construction Intelligence Platform is an intelligent, full-stack decision-support system designed to assist construction professionals across multiple stages of construction planning, execution, and monitoring. The platform leverages multimodal artificial intelligence, enabling it to analyze textual inputs, construction images, and structured project data to generate accurate, actionable, and context-aware insights. Traditional construction management practices rely heavily on manual supervision, static documentation, and experience-based judgments. These methods often fail to provide real-time intelligence, integrated safety analysis, or automated planning support. As construction projects increase in complexity, there is a growing need for AI-driven systems that can interpret unstructured data, reduce human error, and enhance decision-making efficiency. To address these challenges, this platform integrates a React.js frontend with a FastAPI-based Python backend, powered by a multimodal large language model. The system supports intelligent features such as construction site safety monitoring, crack detection and analysis, real estate valuation, construction project planning, daily site assistance, weather-aware advisory, and construction knowledge assistance. Strict JSON-based data contracts ensure frontend stability and reliable AI integration.
+
+# Project Instructions
+- Set up the development environment using Python 3.9+, Node.js, FastAPI, React.js, and Vite, and install all required dependencies.
+
+- Configure the backend and AI services by creating the FastAPI server, setting environment variables securely, and connecting the multimodal LLM through the required API.
+
+- Develop the multimodal input modules to accept construction images, text descriptions, and structured project information for AI analysis.
+
+- Implement safety and crack analysis to identify construction hazards, PPE issues, crack types, severity levels, probable causes, and recommended corrective actions.
+
+- Implement planning and valuation features for material estimation, construction cost calculation, task scheduling, architectural visualization, and real-estate valuation.
+
+- Integrate the React frontend with FastAPI APIs and ensure AI responses follow strict JSON schemas for stable and predictable UI rendering.
+
+- Test the complete application using functional, end-to-end, UI stability, and edge-case testing, including incomplete images and unexpected inputs.
+
+- Prepare the project for deployment and demonstration by validating startup procedures, frontend builds, AI outputs, screenshots, documentation, and known limitations.
+
+### Skills Required
+- Python (Programming Language)
+- FastAPI
+- React.js (Javascript Library)
+- Large Language Modeling
+- Prompt Engineering
+- HTML5
+- CSS Frameworks
