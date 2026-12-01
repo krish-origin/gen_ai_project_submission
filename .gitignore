@@ -1,0 +1,20 @@
+# Python & Virtual Environments
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment Variables & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Node & Frontend Builds
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
